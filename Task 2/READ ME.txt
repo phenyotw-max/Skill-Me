@@ -1,0 +1,21 @@
+ FileWatch — Task 2: Baselines & Change Detection
+
+A Python file integrity monitor built for Task 2 of the SkillMe Cybersecurity Internship to create JSON baselines of a directory and detect added, modified, or deleted files.
+
+ Legal & Ethical Notice
+Scanning, monitoring, or testing systems or folders you do not own or have explicit written permission to test is illegal. This project is strictly for educational use on your own local test folders.
+
+Task 2: Usage
+
+ Project Files:
+
+- Filewatch_Task_2.py — Main Task 2 script for creating folder baselines and checking for file changes.
+- Filewatch_task_2_stretch_goal.py — Stretch goal implementation extending Task 2 functionality.
+- Test_filewatch_task_2.py — Pytest test suite for verifying Task 2 behavior.
+- Baseline.json — Saved baseline snapshot of monitored files.
+- Baseline_meta.json — Metadata file accompanying the baseline snapshot.
+- Test Folder/ — Local directory used for testing baseline creation and change detection.
+
+ Stretch Goal: File Size & Modified Time Tracking
+- Metadata recording: File size and last modified time are captured alongside baseline records (including via `filewatch_task_2_stretch_goal.py` and `baseline_meta.json`).
+- Change report details: File size and modified time details are displayed in the change report when reviewing tracked files.
