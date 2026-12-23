@@ -1,0 +1,19 @@
+ FileWatch — File Integrity Monitor
+
+ Legal & Ethical Notice
+Scanning, monitoring, or attacking systems or folders you do not own or have explicit written permission to test is illegal. This project is strictly for educational use on your own local test folders.
+
+Task 3: Continuous Monitoring & Configuration
+
+ Project Files
+- Filewatch_Task_3.py — Main script for hashing files, saving/checking baselines, and continuous monitoring (watch)
+- config.json — Configuration file holding ignore rules (such as .tmp and .git).
+- baseline.json — Saved file snapshot used for comparisons.
+- filewatch.log — Log file recording monitoring events and errors with timestamps.
+- Test Folder - Where all the tests and practice for my code was done.
+
+Stretch Goal:
+
+ Stretch Goal: HMAC Baseline Signing
+- Signing: When creating baseline.json, an HMAC-SHA256 signature is written to baseline.sig using a secret key.
+- Tamper check: When running check or watch, the signature is verified before trusting baseline.json—if the baseline was modified, a warning is shown and logged.

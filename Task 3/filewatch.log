@@ -1,0 +1,34 @@
+2026-12-10 18:35:33,214 | INFO | Started watching 'Test Folder' every 2s
+2026-12-10 18:35:35,344 | INFO | ADDED: Task 2 Test\Top 3 Artists.txt
+2026-12-10 18:35:35,345 | INFO | ADDED: Task 2 Test\Work for next year.txt
+2026-12-10 18:35:35,345 | WARNING | DELETED: Task 2 Test\Top 3 Artisits.txt
+2026-12-10 18:36:05,464 | INFO | ADDED: Task 3 Test\Top 3 Artists.txt
+2026-12-10 18:36:05,464 | INFO | ADDED: Task 3 Test\Work for next year.txt
+2026-12-10 18:36:05,464 | WARNING | DELETED: Task 2 Test\Top 3 Artists.txt
+2026-12-10 18:36:05,464 | WARNING | DELETED: Task 2 Test\Work for next year.txt
+2026-12-10 18:36:09,485 | INFO | ADDED: Task 3 Test\New Text Document.txt
+2026-12-10 18:36:17,526 | INFO | ADDED: Task 3 Test\This is adding a new File.txt
+2026-12-10 18:36:17,527 | WARNING | DELETED: Task 3 Test\New Text Document.txt
+2026-12-10 18:36:31,602 | WARNING | MODIFIED: Task 3 Test\This is adding a new File.txt
+2026-12-10 18:36:55,708 | WARNING | DELETED: Task 3 Test\Work for next year.txt
+2026-12-10 18:37:47,530 | INFO | Stopped watching cleanly via Ctrl+C
+2026-12-10 18:39:03,052 | INFO | Started watching 'Test Folder' every 2s
+2026-12-10 18:39:05,062 | INFO | ADDED: Task 3 Test\This is adding a new File.txt
+2026-12-10 18:39:05,062 | INFO | ADDED: Task 3 Test\Top 3 Artists.txt
+2026-12-10 18:39:05,062 | WARNING | DELETED: Task 2 Test\Top 3 Artisits.txt
+2026-12-10 18:42:35,955 | INFO | ADDED: Task 3 Test\New Text Document.txt
+2026-12-10 18:42:45,992 | INFO | ADDED: Task 3 Test\test.tmp.txt
+2026-12-10 18:42:45,992 | WARNING | DELETED: Task 3 Test\New Text Document.txt
+2026-12-10 18:43:18,114 | WARNING | DELETED: Task 3 Test\test.tmp.txt
+2026-12-10 19:20:24,495 | INFO | Stopped watching cleanly via Ctrl+C
+2026-12-10 19:23:17,137 | INFO | Started watching 'Test Folder' every 2s
+2026-12-10 19:23:19,150 | INFO | ADDED: Task 3 Test\This is adding a new File.txt
+2026-12-10 19:23:19,150 | INFO | ADDED: Task 3 Test\Top 3 Artists.txt
+2026-12-10 19:23:19,151 | WARNING | DELETED: Task 2 Test\Top 3 Artisits.txt
+2026-12-10 19:23:23,166 | INFO | ADDED: Task 3 Test\New Text Document.txt
+2026-12-10 19:23:33,207 | INFO | ADDED: Task 3 Test\Permision lock test.txt
+2026-12-10 19:23:33,207 | WARNING | DELETED: Task 3 Test\New Text Document.txt
+2026-12-10 19:27:12,114 | INFO | ADDED: Task 3 Test\Permission lock test.txt
+2026-12-10 19:27:12,115 | WARNING | DELETED: Task 3 Test\Permision lock test.txt
+2026-12-10 19:29:14,719 | WARNING | DELETED: Task 3 Test\Permission lock test.txt
+2026-12-10 19:30:41,180 | INFO | ADDED: Task 3 Test\Permission lock test.txt
